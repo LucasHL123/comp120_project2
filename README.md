@@ -71,6 +71,8 @@ Here is a list of the functions used and what they do:
 The serial monitor on the Arduino IDE can be used to provide addition information about the game's progression. This includes the current level, the generated sequence and the game results. Please note that the serial monitor is not required to play the game.
 
 Sample serial monitor:
+
+
 ![Sample serial monitor](2608a9f1-4f2f-4446-b862-9220403dd9e0.png)
 
 
