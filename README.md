@@ -63,7 +63,7 @@ Here is a list of the functions used and what they do:
 - playSound (int soundID) Plays a different sound through the Piezo speaker based on the supplied sound ID.
 - getUserInput() Detects the player's button press within the time limit, provides visual and audio feedback, and returns the corresponding character (L, R, or X for a timeout)
 - playerMove() Compares the player's inputs against the stored sequence and determines whether to advance to the next level or reset the game. Returns 1 for success and 0 for failure.
-- desplayseq() Displays the current level and sequence in the Serial Monitor while physically displaying the sequence using the LEDs and speaker
+- displayseq() Displays the current level and sequence in the Serial Monitor while physically displaying the sequence using the LEDs and speaker
 - nextLevel() Randomly generates a left or right sequence element and stores it at the corresponding index in the sequence array.
 - loop() Controls the main game cycle by displaying the sequence, processing play inputs, and generating the next sequence element.
 
