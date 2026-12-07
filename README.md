@@ -28,7 +28,7 @@ Here is a photo of the TinkerCad circuit:
 ![TinkerCad circuit](5da89274-9901-4b76-9605-42b8f0cabc84.png)
 
 Here is a photo of the physical circuit:
-
+![Physical circuit](f025ccb1-4cba-40c1-9c7e-f866a7cebb4f.jpg)
 
 # Game Instructions
 1. Plug in the USB and upload the Arduino IDE code to automatically start the game
