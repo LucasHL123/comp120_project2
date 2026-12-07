@@ -28,6 +28,8 @@ Here is a photo of the TinkerCad circuit:
 ![TinkerCad circuit](5da89274-9901-4b76-9605-42b8f0cabc84.png)
 
 Here is a photo of the physical circuit:
+
+
 ![Physical circuit](f025ccb1-4cba-40c1-9c7e-f866a7cebb4f.jpg)
 
 # Game Instructions
@@ -67,6 +69,9 @@ Here is a list of the functions used and what they do:
 
 # Serial Monitor
 The serial monitor on the Arduino IDE can be used to provide addition information about the game's progression. This includes the current level, the generated sequence and the game results. Please note that the serial monitor is not required to play the game.
+
+Sample serial monitor:
+![Sample serial monitor](2608a9f1-4f2f-4446-b862-9220403dd9e0.png)
 
 
 
