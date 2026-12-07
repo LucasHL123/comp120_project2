@@ -25,8 +25,10 @@ The following components were used to construct the game:
 # Circuit
 
 Here is a photo of the TinkerCad circuit:
+![TinkerCad circuit](5da89274-9901-4b76-9605-42b8f0cabc84.png)
 
 Here is a photo of the physical circuit:
+
 
 # Game Instructions
 1. Plug in the USB and upload the Arduino IDE code to automatically start the game
